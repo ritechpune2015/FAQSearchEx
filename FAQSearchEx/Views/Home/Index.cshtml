@@ -1,0 +1,33 @@
+﻿@model FAQSearchEx.Models.FaqViewModel
+<html>
+    <head>
+        <title> FAQ </title>
+    </head>
+    <body>
+    <h2>Semantic FAQ Search</h2>
+
+    <form method="post">
+
+        <textarea asp-for="Question" rows="5"
+                  cols="60">
+    </textarea>
+
+        <br />
+
+        <button type="submit">
+            Ask
+        </button>
+
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.Answer))
+    {
+        <hr />
+
+        <h3>Answer</h3>
+
+        <p>@Model.Answer</p>
+    }
+
+ </body>
+</html>
